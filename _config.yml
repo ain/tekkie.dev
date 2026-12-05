@@ -13,8 +13,8 @@ user_image: /assets/ain.jpg
 logo: /assets/ain.jpg
 job_title: CTO
 employer:
-  name: Samwise
-  url: https://samwise-media.com
+  name: Meraki Media
+  url: https://actmeraki.com
 
 # Build settings
 markdown: kramdown
